@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudio Giaco | Contabilidad Online en toda Argentina</title>
+    <meta name="description" content="Contadora pública matriculada. Asesoramiento contable 100% online para monotributistas, autónomos y empresas en toda Argentina. Consultas sin cargo.">
+    <meta name="keywords" content="contadora online, monotributo, AFIP, impuestos, contabilidad Argentina, responsable inscripto, liquidación sueldos">
+    <meta property="og:title" content="Estudio Giaco | Contabilidad Online en toda Argentina">
+    <meta property="og:description" content="Ordenamos tus impuestos de forma simple y 100% online. Asesoramiento profesional para monotributistas y empresas.">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header id="header">
+        <div class="container navbar">
+            <a href="#" class="logo" aria-label="Estudio Giaco - Inicio">
+                <i data-lucide="calculator"></i>
+                Estudio <span class="logo-accent">Giaco</span>
+            </a>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="#servicios">Servicios</a>
+                <a href="#sobre-mi">Sobre mí</a>
+                <a href="#beneficios">Beneficios</a>
+                <a href="#como-trabajamos">Online</a>
+                <a href="#contacto" class="btn-nav">
+                    <i data-lucide="message-circle"></i>
+                    Consultar ahora
+                </a>
+            </nav>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </button>
+        </div>
+
+        <!-- Mobile Nav -->
+        <div class="mobile-nav" id="mobile-nav">
+            <a href="#servicios">Servicios</a>
+            <a href="#sobre-mi">Sobre mí</a>
+            <a href="#beneficios">Beneficios</a>
+            <a href="#como-trabajamos">Trabajo online</a>
+            <a href="#contacto" class="btn-nav-mobile">
+                Consultar ahora por WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="hero">
+        <div class="hero-grid-pattern"></div>
+
+        <div class="container hero-content">
+            <div class="hero-badge reveal">
+                <i data-lucide="map-pin"></i>
+                Mar del Plata · Servicio 100% online en todo el país
+            </div>
+
+            <h1 class="reveal">
+                Tu tranquilidad contable,<br>
+                <span class="highlight">estés donde estés.</span>
+            </h1>
+
+            <p class="hero-subtitle reveal">
+                Ordenamos tus impuestos y finanzas de forma simple y sin complicaciones.
+                Asesoramiento profesional para monotributistas, autónomos y empresas en toda Argentina.
+            </p>
+
+            <div class="hero-actions reveal">
+                <a href="javascript:void(0)" onclick="contactWhatsApp('Hola, estoy consultando desde la web. Me gustaría recibir asesoramiento contable.')" class="btn-primary" id="hero-cta">
+                    <i data-lucide="message-circle"></i>
+                    Hablar por WhatsApp
+                </a>
+                <a href="#servicios" class="btn-secondary">
+                    <i data-lucide="arrow-down"></i>
+                    Ver servicios
+                </a>
+            </div>
+
+            <div class="hero-stats reveal">
+                <div class="hero-stat">
+                    <span class="hero-stat-number">100%</span>
+                    <span class="hero-stat-label">Online y remoto</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number">24hs</span>
+                    <span class="hero-stat-label">Respuesta promedio</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number">🇦🇷</span>
+                    <span class="hero-stat-label">Todo el país</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+                <path d="M0 32L60 37.3C120 43 240 53 360 53.3C480 53 600 43 720 42.7C840 43 960 53 1080 55.7C1200 58 1320 53 1380 50.7L1440 48V80H1380C1320 80 1200 80 1080 80C960 80 840 80 720 80C600 80 480 80 360 80C240 80 120 80 60 80H0V32Z" fill="white"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ========== SERVICIOS ========== -->
+    <section class="section" id="servicios">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-badge">
+                    <i data-lucide="briefcase"></i>
+                    Nuestros Servicios
+                </span>
+                <h2 class="section-title">Soluciones contables a tu medida</h2>
+                <p class="section-subtitle mx-auto">Cada cliente es único. Por eso adaptamos nuestro servicio a lo que realmente necesitás.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Monotributo -->
+                <div class="service-card reveal">
+                    <div class="service-icon-wrap">
+                        <i data-lucide="user"></i>
+                    </div>
+                    <h3>Monotributistas</h3>
+                    <ul class="service-list">
+                        <li><i data-lucide="check"></i> Alta y baja de monotributo</li>
+                        <li><i data-lucide="check"></i> Recategorización cuatrimestral</li>
+                        <li><i data-lucide="check"></i> Control de facturación y límites</li>
+                        <li><i data-lucide="check"></i> Gestión de trámites AFIP</li>
+                    </ul>
+                </div>
+
+                <!-- Autónomos / RI -->
+                <div class="service-card reveal">
+                    <div class="service-icon-wrap">
+                        <i data-lucide="trending-up"></i>
+                    </div>
+                    <h3>Autónomos / Resp. Inscriptos</h3>
+                    <ul class="service-list">
+                        <li><i data-lucide="check"></i> Liquidación de IVA mensual</li>
+                        <li><i data-lucide="check"></i> Impuesto a las Ganancias</li>
+                        <li><i data-lucide="check"></i> Declaraciones juradas</li>
+                        <li><i data-lucide="check"></i> Planificación fiscal</li>
+                    </ul>
+                </div>
+
+                <!-- Empresas -->
+                <div class="service-card reveal">
+                    <div class="service-icon-wrap">
+                        <i data-lucide="building-2"></i>
+                    </div>
+                    <h3>Empresas & Pymes</h3>
+                    <ul class="service-list">
+                        <li><i data-lucide="check"></i> Contabilidad integral</li>
+                        <li><i data-lucide="check"></i> Liquidación de sueldos</li>
+                        <li><i data-lucide="check"></i> Cargas sociales y DDJJ</li>
+                        <li><i data-lucide="check"></i> Informes periódicos</li>
+                    </ul>
+                </div>
+
+                <!-- Asesoría -->
+                <div class="service-card reveal">
+                    <div class="service-icon-wrap">
+                        <i data-lucide="shield-check"></i>
+                    </div>
+                    <h3>Asesoría Personalizada</h3>
+                    <ul class="service-list">
+                        <li><i data-lucide="check"></i> Seguimiento mensual continuo</li>
+                        <li><i data-lucide="check"></i> Consultas rápidas por WhatsApp</li>
+                        <li><i data-lucide="check"></i> Prevención de multas y problemas</li>
+                        <li><i data-lucide="check"></i> Optimización de costos fiscales</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ¿EN QUÉ SITUACIÓN ESTÁS? ========== -->
+    <section class="section situation-section" id="situacion">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-badge">
+                    <i data-lucide="compass"></i>
+                    Tu situación
+                </span>
+                <h2 class="section-title">¿En qué situación estás hoy?</h2>
+                <p class="section-subtitle mx-auto">Elegí la opción que mejor te represente y recibí una respuesta personalizada.</p>
+            </div>
+
+            <div class="situation-grid">
+                <div class="situation-card reveal" onclick="contactWhatsApp('Hola, soy monotributista y necesito ayuda para poner mis impuestos en orden.')">
+                    <div class="situation-icon">
+                        <i data-lucide="user-check"></i>
+                    </div>
+                    <h4>Soy Monotributista</h4>
+                    <p>Quiero delegar mi gestión mensual y no preocuparme por vencimientos.</p>
+                </div>
+
+                <div class="situation-card reveal" onclick="contactWhatsApp('Hola, quiero empezar un emprendimiento y necesito asesoramiento para arrancar bien.')">
+                    <div class="situation-icon">
+                        <i data-lucide="rocket"></i>
+                    </div>
+                    <h4>Quiero Emprender</h4>
+                    <p>Necesito saber cómo arrancar, darme de alta y facturar correctamente.</p>
+                </div>
+
+                <div class="situation-card reveal" onclick="contactWhatsApp('Hola, tengo una empresa y busco un servicio contable más ágil y profesional.')">
+                    <div class="situation-icon">
+                        <i data-lucide="building"></i>
+                    </div>
+                    <h4>Tengo una Empresa</h4>
+                    <p>Busco contabilidad integral, sueldos e impuestos en un solo lugar.</p>
+                </div>
+
+                <div class="situation-card reveal" onclick="contactWhatsApp('Hola, necesito ordenar mis impuestos y resolver trámites pendientes con AFIP.')">
+                    <div class="situation-icon">
+                        <i data-lucide="help-circle"></i>
+                    </div>
+                    <h4>Necesito Orden</h4>
+                    <p>Tengo deudas, trámites pendientes o dudas puntuales que resolver.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SOBRE MÍ ========== -->
+    <section class="section" id="sobre-mi">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-wrap reveal-left">
+                    <div class="about-image-placeholder" id="about-photo">
+                        <i data-lucide="camera"></i>
+                        <p>Tu foto va acá</p>
+                    </div>
+                    <div class="about-float-badge">
+                        <div class="badge-icon">
+                            <i data-lucide="award"></i>
+                        </div>
+                        <div class="badge-text">
+                            <strong>CPN Matriculada</strong>
+                            <span>Mar del Plata, Argentina</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-content reveal-right">
+                    <span class="section-badge">
+                        <i data-lucide="heart"></i>
+                        Sobre mí
+                    </span>
+                    <h2 class="section-title">Cercanía y profesionalismo,<br>sin importar la distancia.</h2>
+                    <p>
+                        Soy Contadora Pública Nacional matriculada y fundadora de <strong>Estudio Giaco</strong>. Desde Mar del Plata, ayudo a clientes de toda la Argentina a organizar sus finanzas y cumplir con sus obligaciones de forma simple y sin estrés.
+                    </p>
+                    <p>
+                        Mi enfoque va más allá de liquidar impuestos. Se trata de brindarte <strong>acompañamiento real</strong>, respuestas claras y la tranquilidad de saber que todo está bajo control mientras vos te dedicás a lo que mejor sabés hacer.
+                    </p>
+
+                    <div class="about-highlights">
+                        <div class="about-highlight">
+                            <div class="about-highlight-icon">
+                                <i data-lucide="clock"></i>
+                            </div>
+                            <div>
+                                <strong>Respuesta rápida</strong>
+                                <span>Contestamos en menos de 24hs.</span>
+                            </div>
+                        </div>
+                        <div class="about-highlight">
+                            <div class="about-highlight-icon">
+                                <i data-lucide="globe"></i>
+                            </div>
+                            <div>
+                                <strong>100% Remoto</strong>
+                                <span>Todo se gestiona online.</span>
+                            </div>
+                        </div>
+                        <div class="about-highlight">
+                            <div class="about-highlight-icon">
+                                <i data-lucide="message-square"></i>
+                            </div>
+                            <div>
+                                <strong>WhatsApp directo</strong>
+                                <span>Comunicación ágil y personal.</span>
+                            </div>
+                        </div>
+                        <div class="about-highlight">
+                            <div class="about-highlight-icon">
+                                <i data-lucide="calendar-check"></i>
+                            </div>
+                            <div>
+                                <strong>Seguimiento continuo</strong>
+                                <span>Acompañamiento todo el año.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== BENEFICIOS ========== -->
+    <section class="section" id="beneficios" style="background: var(--bg-soft);">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-badge">
+                    <i data-lucide="star"></i>
+                    Ventajas
+                </span>
+                <h2 class="section-title">¿Por qué elegir Estudio Giaco?</h2>
+                <p class="section-subtitle mx-auto">No es solo contabilidad. Es tener a alguien que cuide tus números como si fueran suyos.</p>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card reveal">
+                    <div class="benefit-card-icon">
+                        <i data-lucide="shield-alert"></i>
+                    </div>
+                    <div>
+                        <h4>Evitás multas y problemas</h4>
+                        <p>Nos adelantamos a los vencimientos para que nunca tengas sorpresas con AFIP.</p>
+                    </div>
+                </div>
+
+                <div class="benefit-card reveal">
+                    <div class="benefit-card-icon">
+                        <i data-lucide="gauge"></i>
+                    </div>
+                    <div>
+                        <h4>Control total de tus impuestos</h4>
+                        <p>Sabés exactamente cuánto pagás, por qué y cuándo. Sin letra chica.</p>
+                    </div>
+                </div>
+
+                <div class="benefit-card reveal">
+                    <div class="benefit-card-icon">
+                        <i data-lucide="zap"></i>
+                    </div>
+                    <div>
+                        <h4>Respuestas rápidas y claras</h4>
+                        <p>Nada de esperar días. Te respondemos por WhatsApp en pocas horas.</p>
+                    </div>
+                </div>
+
+                <div class="benefit-card reveal">
+                    <div class="benefit-card-icon">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <div>
+                        <h4>Acompañamiento todo el año</h4>
+                        <p>No desaparecemos después de liquidar. Estamos con vos mes a mes.</p>
+                    </div>
+                </div>
+
+                <div class="benefit-card reveal">
+                    <div class="benefit-card-icon">
+                        <i data-lucide="laptop"></i>
+                    </div>
+                    <div>
+                        <h4>Sin papeles ni traslados</h4>
+                        <p>Todo se resuelve de forma digital. Sin necesidad de ir a ningún lado.</p>
+                    </div>
+                </div>
+
+                <div class="benefit-card reveal">
+                    <div class="benefit-card-icon">
+                        <i data-lucide="heart-handshake"></i>
+                    </div>
+                    <div>
+                        <h4>Explicamos lo complejo simple</h4>
+                        <p>Hablamos claro, sin tecnicismos. Que entiendas todo lo que hacemos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CÓMO TRABAJAMOS ONLINE ========== -->
+    <section class="section" id="como-trabajamos">
+        <div class="container">
+            <div class="text-center reveal" style="margin-bottom: 3rem;">
+                <span class="section-badge">
+                    <i data-lucide="wifi"></i>
+                    Trabajo remoto
+                </span>
+                <h2 class="section-title">Así trabajamos de forma online</h2>
+                <p class="section-subtitle mx-auto">Tres pasos simples para que tu contabilidad esté al día sin moverte de tu casa.</p>
+            </div>
+
+            <div class="remote-section reveal">
+                <div class="remote-steps">
+                    <div class="remote-step">
+                        <div class="remote-step-number">1</div>
+                        <div class="remote-step-icon">
+                            <i data-lucide="smartphone"></i>
+                        </div>
+                        <h4>Nos contactás</h4>
+                        <p>Por WhatsApp, email o videollamada. Te escuchamos y entendemos tu situación.</p>
+                    </div>
+
+                    <div class="remote-step">
+                        <div class="remote-step-number">2</div>
+                        <div class="remote-step-icon">
+                            <i data-lucide="file-check"></i>
+                        </div>
+                        <h4>Gestionamos todo</h4>
+                        <p>Accedemos a los portales de AFIP y organismos de forma remota y segura.</p>
+                    </div>
+
+                    <div class="remote-step">
+                        <div class="remote-step-number">3</div>
+                        <div class="remote-step-icon">
+                            <i data-lucide="check-circle"></i>
+                        </div>
+                        <h4>Recibís los resultados</h4>
+                        <p>Comprobantes, DDJJ y reportes directo en tu email. Claro y prolijo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA FINAL ========== -->
+    <section class="cta-section" id="contacto">
+        <div class="container">
+            <div class="cta-box reveal">
+                <h2>¿Hablamos sobre tus impuestos?</h2>
+                <p>No esperes a tener una multa o un problema con AFIP. Empezá hoy a gestionar tus finanzas de forma profesional y tranquila. La primera consulta es sin cargo.</p>
+                <a href="javascript:void(0)" onclick="contactWhatsApp('Hola, estoy consultando desde la web. Me gustaría agendar una consulta sin cargo.')" class="btn-cta-large" id="cta-final">
+                    <i data-lucide="message-circle"></i>
+                    Consulta sin cargo vía WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo">
+                        <i data-lucide="calculator"></i>
+                        Estudio <span class="logo-accent">Giaco</span>
+                    </div>
+                    <p>Contadora Pública Nacional · Mar del Plata, Argentina</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#servicios">Servicios</a>
+                    <a href="#sobre-mi">Sobre mí</a>
+                    <a href="#beneficios">Beneficios</a>
+                    <a href="#contacto">Contacto</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Estudio Giaco. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== WHATSAPP FLOAT ========== -->
+    <a href="javascript:void(0)" onclick="contactWhatsApp('Hola, vengo de la web y me gustaría hacer una consulta.')" class="whatsapp-float" aria-label="Contactar por WhatsApp" id="whatsapp-float">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
