@@ -3,8 +3,8 @@
 // =============================================
 
 // --- WhatsApp Configuration ---
-// ⚠️ Reemplazar con el número real (código de país + área + número, sin espacios ni guiones)
-const WHATSAPP_NUMBER = '5492235000000'; // Ejemplo: +54 9 223 500-0000
+// Número de WhatsApp de Florencia Giaco (Contadora)
+const WHATSAPP_NUMBER = '5492235033695'; // +54 9 2235 03-3695
 
 function contactWhatsApp(message) {
     const encodedMsg = encodeURIComponent(message);
