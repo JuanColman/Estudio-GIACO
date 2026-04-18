@@ -755,31 +755,19 @@ header.scrolled {
     position: relative;
 }
 
-.about-image-placeholder {
+.about-photo {
     width: 100%;
     aspect-ratio: 3/4;
-    background: linear-gradient(135deg, var(--bg-soft), var(--bg-card));
     border-radius: var(--radius-xl);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    color: var(--text-muted);
-    border: 2px dashed var(--border);
-    position: relative;
-    overflow: hidden;
+    object-fit: cover;
+    object-position: center 25%;
+    box-shadow: var(--shadow-xl);
+    display: block;
+    transition: transform 0.5s var(--ease);
 }
 
-.about-image-placeholder svg {
-    width: 48px;
-    height: 48px;
-    margin-bottom: 1rem;
-    opacity: 0.4;
-}
-
-.about-image-placeholder p {
-    font-size: 0.9rem;
-    opacity: 0.6;
+.about-photo:hover {
+    transform: scale(1.02);
 }
 
 /* Decorative floating badge on image */
